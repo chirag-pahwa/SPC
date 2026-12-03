@@ -1,0 +1,11 @@
+#include <stdio.h>
+int globalCount=100;
+void demo(void) {
+    auto int a=1;
+    static int s=0;
+    register int r=3;
+    s++;
+    printf("auto=%d static=%d register=%d extern=%d\n",
+           a,s,r,globalCount);
+}
+int main(void) { demo(); demo(); return 0; }
