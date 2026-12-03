@@ -1,7 +1,0 @@
-#include <stdio.h>
-/* Program to display a greeting */
-int main(void) {
-    // printf displays text on the screen
-    printf("Hello, C!\n");
-    return 0;
-}
