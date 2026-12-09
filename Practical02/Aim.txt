@@ -1,0 +1,18 @@
+Title:
+  Print Hello, C! with comments and basic syntax
+
+Aim / Objective:
+  Write a simple C program to print "Hello, C!" on the screen. Include comments, main() function and basic syntax. Compile and run the program.
+
+Concept Used:
+  Single-line and multi-line comments, basic C syntax (semicolons, braces, \n escape sequence), main() as the starting function and return 0.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical02.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical02.c -o Practical02
+  .\Practical02
