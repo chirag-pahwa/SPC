@@ -1,0 +1,18 @@
+Title:
+  Array of marks (total, average, highest, lowest) and 2D matrix addition
+
+Aim / Objective:
+  Create a program to store marks of student in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+Concept Used:
+  1D arrays with loops for total, average, minimum and maximum; 2D arrays and element-wise matrix addition.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical22.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical22.c -o Practical22
+  .\Practical22
