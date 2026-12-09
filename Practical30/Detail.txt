@@ -1,0 +1,18 @@
+Title:
+  Menu-driven program using string functions
+
+Aim / Objective:
+  Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+Concept Used:
+  string.h functions (strlen, strcat, strcpy, strcmp, strrev), do-while menu loop and switch-case.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h, string.h)
+
+Files in This Folder:
+  Practical30.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical30.c -o Practical30
+  .\Practical30
