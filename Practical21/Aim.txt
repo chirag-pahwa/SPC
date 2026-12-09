@@ -1,0 +1,19 @@
+
+Title:
+  Storage classes: auto, static, register and extern
+
+Aim / Objective:
+  Experiment with auto, static, register, and extern variables.
+
+Concept Used:
+  Storage classes in C: auto, register, extern and static (scope, lifetime and behavior).
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical21.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical21.c -o Practical21
+  .\Practical21
