@@ -1,0 +1,18 @@
+Title:
+  Count digits and reverse a number
+
+Aim / Objective:
+  Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concept Used:
+  while loops, digit counting and reversing a number using reverse = reverse * 10 + digit.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical13.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical13.c -o Practical13
+  .\Practical13
