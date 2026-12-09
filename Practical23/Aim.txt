@@ -1,0 +1,18 @@
+Title:
+  Find duplicates in an array
+
+Aim / Objective:
+  Practice: given an array of integers, find all duplicates in the array.
+
+Concept Used:
+  1D array, nested loops for comparing elements, flag variable and break.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical23.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical23.c -o Practical23
+  .\Practical23
