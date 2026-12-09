@@ -1,0 +1,18 @@
+Title:
+  Calculate grades and display grade remarks using switch-case
+
+Aim / Objective:
+  Create a program that calculates grades based on marks using if-else-if and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+Concept Used:
+  Conditional statements and selection based on marks/grade.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical10.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical10.c -o Practical10
+  .\Practical10
