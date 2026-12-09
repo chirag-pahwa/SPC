@@ -1,0 +1,18 @@
+Title:
+  Fibonacci series generation
+
+Aim / Objective:
+  Implement a program to generate the Fibonacci series.
+
+Concept Used:
+  Count-controlled for loop with rolling variables (a, b, next).
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical14.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical14.c -o Practical14
+  .\Practical14
