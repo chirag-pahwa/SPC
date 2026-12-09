@@ -1,0 +1,18 @@
+Title:
+  Install C compiler, set up IDE and run the first Hello, World! program
+
+Aim / Objective:
+  Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program.
+
+Concept Used:
+  Installation and configuration of Code::Blocks with MinGW (GCC), basic structure of a C program (#include <stdio.h>, main(), printf(), return 0).
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), Code::Blocks / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical01.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical01.c -o Practical01
+  .\Practical01
