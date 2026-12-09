@@ -1,0 +1,18 @@
+Title:
+  Macros and preprocessor directives using #define
+
+Aim / Objective:
+  Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+Concept Used:
+  Preprocessor directives (#include, #define), symbolic constants using macros, and comments to disable code.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical03.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical03.c -o Practical03
+  .\Practical03
