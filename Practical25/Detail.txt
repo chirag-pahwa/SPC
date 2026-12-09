@@ -1,0 +1,18 @@
+Title:
+  Transpose of a matrix
+
+Aim / Objective:
+  Use array concept to find transpose of a Matrix.
+
+Concept Used:
+  2D arrays and swapping row/column indices (transpose[j][i] = a[i][j]).
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical25.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical25.c -o Practical25
+  .\Practical25
