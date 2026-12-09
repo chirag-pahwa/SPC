@@ -1,0 +1,18 @@
+Title:
+  Matrix multiplication using multi-dimensional arrays
+
+Aim / Objective:
+  Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+
+Concept Used:
+  2D arrays, dimension validation (columns of first == rows of second), triple nested loops.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical24.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical24.c -o Practical24
+  .\Practical24
