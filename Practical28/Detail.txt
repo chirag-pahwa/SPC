@@ -1,0 +1,18 @@
+Title:
+  Add two complex numbers using structures
+
+Aim / Objective:
+  Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used:
+  struct Complex with real and imaginary parts, component-wise addition.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical28.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical28.c -o Practical28
+  .\Practical28
