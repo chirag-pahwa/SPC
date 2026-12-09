@@ -1,0 +1,18 @@
+Title:
+  User-defined functions: factorial, prime check and swap
+
+Aim / Objective:
+  Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+Concept Used:
+  Functions, call by value and call by reference using pointers.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical20.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical20.c -o Practical20
+  .\Practical20
