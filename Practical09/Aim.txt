@@ -1,0 +1,18 @@
+Title:
+  Evaluate mathematical equations using math.h
+
+Aim / Objective:
+  Write a program to evaluate each of the following equations. (i) V = u + at. (ii) S = ut + 1/2at^2 (iii) T = 2*a + sqrt(b) + 9c (iv) H = sqrt(b^2 + p^2)
+
+Concept Used:
+  Inclusion of <math.h>, sqrt() function, float variables and converting algebraic formulas into C expressions.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h, math.h)
+
+Files in This Folder:
+  Practical09.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical09.c -o Practical09 -lm
+  .\Practical09
