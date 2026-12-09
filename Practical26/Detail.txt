@@ -1,0 +1,18 @@
+Title:
+  Structure for student details with array of structures
+
+Aim / Objective:
+  Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concept Used:
+  struct (roll no, name, age, marks), array of structures and the dot operator.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical26.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical26.c -o Practical26
+  .\Practical26
