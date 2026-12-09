@@ -1,0 +1,18 @@
+Title:
+  Armstrong number check using for loop
+
+Aim / Objective:
+  Create a program to check a number is Armstrong or not using for loop.
+
+Concept Used:
+  for loop, digit extraction using % and /, comparing the sum of powers of digits with the original number.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical12.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical12.c -o Practical12
+  .\Practical12
