@@ -1,0 +1,18 @@
+Title:
+  Switch-case: vowel/consonant check and positive/negative/zero check
+
+Aim / Objective:
+  Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant (ii) To check whether a number is positive, negative or zero
+
+Concept Used:
+  switch-case with grouped case labels (fall-through), scanf(" %c") to skip leftover newline, sign normalization (1, -1, 0).
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical15.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical15.c -o Practical15
+  .\Practical15
