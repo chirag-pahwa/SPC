@@ -1,0 +1,18 @@
+Title:
+  Add two distances (feet and inches) using structures
+
+Aim / Objective:
+  Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used:
+  struct Distance, field-wise addition and normalization (12 inches = 1 foot) using / and %.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical27.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical27.c -o Practical27
+  .\Practical27
