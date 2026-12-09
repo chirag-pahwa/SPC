@@ -1,0 +1,18 @@
+Title:
+  Take name, age and marks as input and print formatted details
+
+Aim / Objective:
+  Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used:
+  Character arrays and int variables, scanf() with format specifiers and address-of operator (&), total of marks and formatted printf() output.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical04.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical04.c -o Practical04
+  .\Practical04
