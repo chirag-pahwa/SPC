@@ -1,0 +1,18 @@
+Title:
+  Star patterns using nested loops
+
+Aim / Objective:
+  Write a program to print the following patterns: (a) a right-angled triangle of stars with 6 rows (* to ******) and (b) a right-angled triangle of stars with 5 rows (* to *****).
+
+Concept Used:
+  Nested for loops (outer loop for rows, inner loop for stars) and line breaks after each row.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical16.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical16.c -o Practical16
+  .\Practical16
