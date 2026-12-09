@@ -1,0 +1,18 @@
+Title:
+  Sum of first n natural numbers using while loop
+
+Aim / Objective:
+  Create a program using while loop to print the sum of first n natural numbers.
+
+Concept Used:
+  Entry-controlled while loop, counter update and accumulator variable.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical11.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical11.c -o Practical11
+  .\Practical11
