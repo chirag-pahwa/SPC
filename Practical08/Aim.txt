@@ -1,0 +1,18 @@
+Title:
+  Ternary operator for maximum of three numbers and type casting
+
+Aim / Objective:
+  Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Concept Used:
+  Nested conditional (ternary) operator and explicit type casting between int, float and char.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical08.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical08.c -o Practical08
+  .\Practical08
