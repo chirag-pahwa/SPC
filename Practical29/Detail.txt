@@ -1,0 +1,18 @@
+Title:
+  Array of structures and array within structure for five employees
+
+Aim / Objective:
+  Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Concept Used:
+  Array of structures combined with an array inside a structure, nested loops.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical29.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical29.c -o Practical29
+  .\Practical29
