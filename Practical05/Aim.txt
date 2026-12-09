@@ -1,0 +1,18 @@
+Title:
+  Variables, constants, naming conventions and scope
+
+Aim / Objective:
+  Declare variables of different types (int, float, char) and constants. Assign values and print them. Practice with naming conventions and scope.
+
+Concept Used:
+  Primitive data types, const qualifier, camelCase and snake_case naming conventions, global vs local scope.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical05.c, detail.txt
+
+Compilation & Execution:
+  gcc Practical05.c -o Practical05
+  .\Practical05
